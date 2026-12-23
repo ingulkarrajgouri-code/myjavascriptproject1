@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evara Events</title>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="#home" class="logo"></span>Evara</a>
+        <nav class="nav-menu" id="navMenu">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#events" class="nav-link">Events</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#plan" class="nav-link">Plan Event</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <button class="menu-btn" id="menuBtn"><i class="fa-solid fa-bars"></i></button>
+    </div>
+</header>
+<section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1>Celebrate big.<span>Remember forever.</span></h1>
+        <p>From intimate celebrations to spectacular weddings and corporate events, we turn your ideas into unforgettable experiences.</p>
+        <div class="hero-buttons">
+            <a href="#plan" class="primary-btn">Plan Your Event<i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </div>
+</section>
+<section class="events section" id="events">
+    <div class="container">
+        <div class="section-heading reveal">
+            <div><span class="eyebrow"></span>
+                <h2>Every celebration deserves a story.</h2>
+            </div>
+           </div>
+        <div class="event-grid">
+            <article class="event-card large reveal">
+                <img src="img/1.png" alt="Wedding Event">
+                <div class="card-gradient"></div>
+                <div class="event-info">
+                    <div><h3>Weddings</h3></div>
+                   </div>
+            </article>
+            <article class="event-card reveal">
+                <img src="img/2.png" alt="Birthday Party">
+                <div class="card-gradient"></div>
+                <div class="event-info">
+                    <div><h3>Birthdays</h3></div>
+                    </div>
+            </article>
+            <article class="event-card reveal">
+                <img src="img/3.png" alt="Corporate Event">
+                <div class="card-gradient"></div>
+                <div class="event-info">
+                    <div><h3>Corporate</h3></div>
+                    </div>
+            </article>
+            <article class="event-card reveal">
+                <img src="img/4.png"
+                    alt="Party">
+                <div class="card-gradient"></div>
+                <div class="event-info">
+                    <div><h3>Parties</h3></div>
+                    </div>
+            </article>
+        </div>
+    </div>
+</section>
+<section class="services section" id="services">
+    <div class="container">
+        <div class="section-heading center reveal"><h2>We plan. You celebrate.</h2></div>
+        <div class="service-grid">
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <h3>Venue Styling</h3>
+                <p>Transform any space into a beautiful environment designed around your event.</p>
+                <a href="#plan">Plan venue<i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card featured reveal">
+                <div class="service-icon">
+                    <i class="fa-solid fa-champagne-glasses"></i>
+                </div>
+                <h3>Full Event Planning</h3>
+                <p>From the first idea to the final guest, we manage your complete event experience.</p>
+                <a href="#plan">Plan my event<i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="service-card reveal">
+                <div class="service-icon">
+                    <i class="fa-solid fa-music"></i>
+                </div>
+                <h3>Entertainment</h3>
+                <p>DJs, live music, performances and entertainment that keep your guests engaged.</p>
+                <a href="#plan">Add entertainment<i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="plan section" id="plan">
+    <div class="container">
+        <div class="plan-wrapper">
+            <div class="plan-intro reveal">
+                <h3>Give us a few details about your celebration and we'll help turn your vision into reality.</h3>
+                <div class="plan-features">
+                    <div><i class="fa-solid fa-circle-check"></i>Personalized event planning</div>
+                    <div><i class="fa-solid fa-circle-check"></i>Professional event team</div>
+                    <div><i class="fa-solid fa-circle-check"></i>Flexible packages</div>
+                    <div><i class="fa-solid fa-circle-check"></i>Stress-free execution</div>
+                </div>
+            </div>
+            <div class="event-form-wrapper reveal">
+                <form id="eventForm">
+                    <div class="form-header">
+                        <h3>Create your event</h3>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <div class="input-box">
+                                <input type="text" id="fullName" placeholder="Enter Your Full Name" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="input-box">
+                                <input type="email" id="email" placeholder="Enter Your Email" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <div class="input-box">
+                                <select id="eventType" required>
+                                    <option value="">Select Event Type</option>
+                                    <option value="Wedding">Wedding</option>
+                                    <option value="Birthday">Birthday</option>
+                                    <option value="Corporate Event">Corporate Event</option>
+                                    <option value="Engagement">Engagement</option>
+                                    <option value="Anniversary">Anniversary</option>
+                                    <option value="Private Party">Private Party</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="input-box">
+                                <input type="number" id="guests" min="1" max="5000" placeholder="Number of Guests" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <div class="input-box">
+                                <input type="date" id="eventDate" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <div class="input-box">
+                                <select id="budget" required>
+                                    <option value="">Select budget</option>
+                                    <option value="₹50,000 - ₹1,00,000">₹50,000 - ₹1,00,000</option>
+                                    <option value="₹1,00,000 - ₹2,50,000">₹1,00,000 - ₹2,50,000</option>
+                                    <option value="₹2,50,000 - ₹5,00,000">₹2,50,000 - ₹5,00,000</option>
+                                    <option value="₹5,00,000 - ₹10,00,000">₹5,00,000 - ₹10,00,000</option>
+                                    <option value="₹10,00,000+">₹10,00,000+</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="event-styles">
+                            <label class="style-option">
+                                <input type="radio" name="eventStyle" value="Elegant">
+                                <span>Elegant</span>
+                            </label>
+                            <label class="style-option">
+                                <input type="radio" name="eventStyle"  value="Modern">
+                                <span>Modern</span>
+                            </label>
+                            <label class="style-option">
+                                <input type="radio" name="eventStyle" value="Traditional">
+                                <span>Traditional</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="input-box">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <input type="text" id="venue" placeholder="Enter Your Preferred Location">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="3" placeholder="Tell us about your theme, decoration, catering, entertainment..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Create My Event Plan
+                        <i class="fa-solid fa-arrow-right"></i></button>
+                    <div class="hidden-details" id="detailsButtonContainer">
+                        <button type="button" id="viewDetailsBtn" class="details-btn"><i class="fa-solid fa-eye"></i>View My Event Details</button>
+                    </div>
+                    <div class="success-message" id="successMessage"><i class="fa-solid fa-circle-check"></i>Your event details have been saved successfully!</div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="contact section" id="contact">
+    <div class="container">
+        <div class="contact-wrapper reveal">
+            <div class="contact-content">
+                <h2>Your perfect event starts here.</h2>
+                <p>Have an idea in mind? Tell us about it. Our event specialists are ready to help you create something extraordinary.</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-regular fa-envelope"></i></div>
+                        <div><strong>evara@gmail.com</strong></div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div><strong>+91 98765 43210</strong></div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-card">
+                <h3>Let's make it unforgettable.</h3>
+                <a href="#plan" class="primary-btn">Plan My Event<i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </div>
+</section>
+<footer>
+    <div class="container footer-content">
+        <div class="footer-logo"><i class="fa-solid fa-sparkles"></i>Evara Events</div>
+        <p>&copy; 2026 Evara Events. Moments made memorable.</p>
+        <div class="social-icons">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+    </div>
+</footer>
+<div class="modal-overlay" id="detailsModal">
+    <div class="details-modal">
+        <button class="close-modal" id="closeModal"><i class="fa-solid fa-xmark"></i></button>
+        <div class="modal-top"><div><h2>Event Details</h2></div>
+        </div>
+        <div class="details-list">
+            <div class="detail-item">
+                <span>Organizer</span>
+                <strong id="detailName">-</strong>
+            </div>
+            <div class="detail-item">
+                <span>Email</span>
+                <strong id="detailEmail">-</strong>
+            </div>
+            <div class="detail-item">
+                <span>Event Type</span>
+                <strong id="detailEventType">-</strong>
+            </div>
+            <div class="detail-item">
+                <span>Guests</span>
+                <strong id="detailGuests">-</strong>
+            </div>
+            <div class="detail-item">
+                <span>Event Date</span>
+                <strong id="detailDate">-</strong>
+            </div>
+            <div class="detail-item">
+                <span>Budget</span>
+                <strong id="detailBudget">-</strong>
+            </div>
+            <div class="detail-item">
+                <span>Event Style</span>
+                <strong id="detailStyle">-</strong></div>
+            <div class="detail-item">
+                <span>Venue</span>
+                <strong id="detailVenue">-</strong>
+            </div>
+            <div class="detail-item full">
+                <span>Special Requirements</span>
+                <strong id="detailMessage">No special requirements</strong>
+            </div>
+        </div>
+        <div class="modal-footer"><button id="closeDetails" class="modal-close-btn">Close</button></div>
+    </div>
+</div>
+<button id="backTop" class="back-top"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="js/app.js"></script>
+</body>
+</html>
